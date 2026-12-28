@@ -1,0 +1,23 @@
+﻿LICENÇA DE USO - COREBAR
+Copyright (c) 2026 Leandro Boletti Alves. Todos os direitos reservados.
+Criado em 28/12/2026.
+
+1. É permitido instalar e usar o CoreBar gratuitamente, para uso pessoal ou no trabalho.
+2. Sem autorização por escrito do autor, é proibido vender, alugar, modificar, fazer
+   engenharia reversa (salvo quando a lei ou as licenças de terceiros permitirem),
+   redistribuir ou publicar o programa, ou remover os créditos.
+3. O nome CoreBar e o ícone não podem ser usados em outros produtos.
+4. O programa é fornecido "como está", sem garantia. Na medida permitida pela lei, o autor
+   não responde por danos ou perda de dados. A limpeza de temporários apaga arquivos
+   de forma definitiva.
+
+COMPONENTES DE TERCEIROS
+Seguem as suas próprias licenças, que prevalecem sobre esta no que se refere a eles.
+- LibreHardwareMonitor (MPL 2.0): https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+- PresentMon, Intel (MIT): https://github.com/GameTechDev/PresentMon
+- Python (PSF License): https://www.python.org
+- pystray (LGPL 3.0): https://github.com/moses-palmer/pystray
+- Pillow (MIT-CMU): https://github.com/python-pillow/Pillow
+- qrcode (BSD): https://github.com/lincolnloop/python-qrcode
+- PyWinRT (MIT): https://github.com/pywinrt/pywinrt
+- PyInstaller (GPL com exceção para os programas gerados): https://pyinstaller.org

@@ -12,6 +12,7 @@ Barra flutuante para Windows que reúne as informações do PC no topo da tela, 
 - Cores, tamanho, opacidade e posição personalizáveis
 - Liberação de RAM e limpeza de arquivos temporários
 - Início junto com o Windows e atualização com autorização do usuário
+- Um sistema de Crosshair que voce vai adorar
 
 ## Como foi feito
 Desenvolvido em C# com .NET 10. Usa a biblioteca LibreHardwareMonitor para os sensores, o PresentMon para o FPS, o Open-Meteo para o clima e o QRCoder para o QR Code de apoio.

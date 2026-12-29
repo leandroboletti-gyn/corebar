@@ -25,6 +25,5 @@ Baixe o Instalador_CoreBar.zip, extraia e execute o instalar.bat.
 
 O programa não possui assinatura digital, então o Windows pode exibir um aviso de editor desconhecido.
 
-Versão: 0.01
 Criado por Leandro Boletti Alves
 © 2026 CoreBar. Todos os direitos reservados.

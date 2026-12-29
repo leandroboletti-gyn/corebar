@@ -1,4 +1,4 @@
-# CoreBar 0.01
+# CoreBar
 
 Barra flutuante para Windows que reúne as informações do PC no topo da tela, sem atrapalhar o uso. Ela se recolhe quando não está em uso e os cliques passam por ela, exceto nos botões.
 

@@ -1,6 +1,6 @@
-﻿LICENÇA DE USO - COREBAR
+LICENÇA DE USO - COREBAR
 Copyright (c) 2026 Leandro Boletti Alves. Todos os direitos reservados.
-Criado em 28/12/2026.
+Criado em 28/12/2026. Atualizado em 30/12/2026.
 
 1. É permitido instalar e usar o CoreBar gratuitamente, para uso pessoal ou no trabalho.
 2. Sem autorização por escrito do autor, é proibido vender, alugar, modificar, fazer
@@ -10,14 +10,22 @@ Criado em 28/12/2026.
 4. O programa é fornecido "como está", sem garantia. Na medida permitida pela lei, o autor
    não responde por danos ou perda de dados. A limpeza de temporários apaga arquivos
    de forma definitiva.
+5. O CoreBar pede permissão de administrador e, com a sua autorização, pode instalar o
+   driver PawnIO e baixar e instalar atualizações.
+6. A mira (crosshair) pode ser proibida pelas regras de alguns jogos. Cabe ao usuário
+   conferir essas regras; o autor não responde por punições ou bloqueios de conta.
+7. Para mostrar a cidade e o clima, o programa consulta serviços na internet
+   (GeoJS, ipwho.is e Open-Meteo), que recebem o endereço IP do usuário. Ele também
+   consulta o GitHub para procurar atualizações.
 
 COMPONENTES DE TERCEIROS
 Seguem as suas próprias licenças, que prevalecem sobre esta no que se refere a eles.
-- LibreHardwareMonitor (MPL 2.0): https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+- .NET, Microsoft (MIT): https://github.com/dotnet/runtime
+- LibreHardwareMonitorLib (MPL 2.0) e suas dependências:
+  https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
 - PresentMon, Intel (MIT): https://github.com/GameTechDev/PresentMon
-- Python (PSF License): https://www.python.org
-- pystray (LGPL 3.0): https://github.com/moses-palmer/pystray
-- Pillow (MIT-CMU): https://github.com/python-pillow/Pillow
-- qrcode (BSD): https://github.com/lincolnloop/python-qrcode
-- PyWinRT (MIT): https://github.com/pywinrt/pywinrt
-- PyInstaller (GPL com exceção para os programas gerados): https://pyinstaller.org
+- QRCoder (MIT): https://github.com/codebude/QRCoder
+- PawnIO (licença própria): https://pawnio.eu
+- Dados do clima: Open-Meteo.com (CC BY 4.0): https://open-meteo.com
+
+Spotify e Deezer são marcas dos seus respectivos donos. O CoreBar não é afiliado a elas.
